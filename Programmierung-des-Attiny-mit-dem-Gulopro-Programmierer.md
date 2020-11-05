@@ -34,3 +34,4 @@ http://drazzy.com/package_drazzy.com_index.json
 
 **Windows-Treiber Installieren**
 * [Treiber](https://zadig.akeo.ie/) herunterladen und installieren
+* Der Guloprog sollte im Gerätemanager nun unter USB-Geräte als USBasp aufgeführt sein
