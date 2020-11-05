@@ -9,6 +9,11 @@ Der Guloprog verfügt zum Anschluss des Mikropozessors über 6 Kabel, die Zurdnu
 |Blau|SCK|7|
 |Gelb|RESET|1|
 
-![Attiny](http://archive.fabacademy.org/2018/labs/fablabcept/students/rutuja-patel/images/week9/ATtiny45WithInfo.jpg)
+Pinlayout:\
+1| U |8\
+2|   |7\
+3|   |6\
+4|___|5\
+
 
 
