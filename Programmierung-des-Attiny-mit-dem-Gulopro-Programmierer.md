@@ -10,10 +10,14 @@ Der Guloprog verfügt zum Anschluss des Mikropozessors über 6 Kabel, die Zurdnu
 |Gelb|RESET|1|
 
 Pinlayout:\
+<pre>
 1| U |8\
 2|   |7\
 3|   |6\
 4|___|5\
+</pre>
 
+**Programmierung des Attiny85 mit Guloprog**
+* Zunächst muss die Attiny-Unterstützung in der Arduino-IDE installiert werden. Gute Anleitung unter [kollino.de](https://www.kollino.de/arduino/attiny-support-unter-arduino-1-6-installieren/)
 
 
