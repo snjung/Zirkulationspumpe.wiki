@@ -11,10 +11,10 @@ Der Guloprog verfügt zum Anschluss des Mikropozessors über 6 Kabel, die Zurdnu
 
 Pinlayout:\
 <pre>
-1| U |8\
-2|   |7\
-3|   |6\
-4|___|5\
+Reset -> 1| U |8 <- 5V
+A3 D3 -> 2|   |7 <- D2 A1 SCK
+A2 D4 -> 3|   |6 <- D1 PWM MISO
+GND ->   4|___|5 <- D0 PWM MOSI
 </pre>
 
 **Programmierung des Attiny85 mit Guloprog**
