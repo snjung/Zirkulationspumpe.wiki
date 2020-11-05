@@ -19,5 +19,7 @@ Pinlayout:\
 
 **Programmierung des Attiny85 mit Guloprog**
 * Zunächst muss die Attiny-Unterstützung in der Arduino-IDE installiert werden. Gute Anleitung unter [kollino.de](https://www.kollino.de/arduino/attiny-support-unter-arduino-1-6-installieren/)
+* Eintrag ergänzen unter Datei -> Voreinstellungen -> Zusätzliche Boardverwalter-URLs\
+http://drazzy.com/package_drazzy.com_index.json
 
 
