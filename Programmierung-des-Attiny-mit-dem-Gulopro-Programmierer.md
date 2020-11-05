@@ -22,7 +22,8 @@ Pinlayout:\
 * Eintrag ergänzen unter Datei -> Voreinstellungen -> Zusätzliche Boardverwalter-URLs\
 http://drazzy.com/package_drazzy.com_index.json
 * IDE neustarten
-* Unter Werkzeuge -> Boardverwalter **ATtiny** auswählen
+* Unter Werkzeuge -> Board -> Boardverwalter AttinyCore installieren
+* Unter Werkzeuge -> Board **ATtiny** auswählen
 * ATtiny85 als Prozessor auswählen
 * Als Clock 1MHz auswählen
 * Als Programmer **USBasp** wählen
