@@ -32,8 +32,9 @@ http://drazzy.com/package_drazzy.com_index.json
 * IDE neustarten
 * Unter Werkzeuge -> Board -> Boardverwalter AttinyCore installieren
 * Unter Werkzeuge -> Board **ATtiny** auswählen
-* ATtiny85 als Prozessor auswählen
-* Als Clock 1MHz auswählen
+* ATtiny85 als Prozessor auswählen (ohne Bootloader)
+* Als Clock 1MHz auswählen (warum genau?)
 * Als Programmer **USBasp** wählen
-
-
+* Korrekten COM-Port auswählen
+* Skech *hochladen mit Programmer*
+* Hochladen wird abgeschlossen trotz Fehlermeldung *avrdude: set SCK frequency to 187500 Hz*. Diese kann man anscheinend ignorieren.
