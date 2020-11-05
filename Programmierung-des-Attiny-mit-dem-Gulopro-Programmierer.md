@@ -20,6 +20,11 @@ Pinlayout:\
 **Programmierung des Attiny85 mit Guloprog**
 
 
+**Windows-Treiber Installieren**
+* [Treiber](https://zadig.akeo.ie/) herunterladen und installieren
+* Der Guloprog sollte im Gerätemanager nun unter USB-Geräte als USBasp aufgeführt sein
+
+
 **Einrichten der Arduino IDE**
 * Zunächst muss die Attiny-Unterstützung in der Arduino-IDE installiert werden. Gute Anleitung unter [kollino.de](https://www.kollino.de/arduino/attiny-support-unter-arduino-1-6-installieren/)
 * Eintrag ergänzen unter Datei -> Voreinstellungen -> Zusätzliche Boardverwalter-URLs\
@@ -32,6 +37,3 @@ http://drazzy.com/package_drazzy.com_index.json
 * Als Programmer **USBasp** wählen
 
 
-**Windows-Treiber Installieren**
-* [Treiber](https://zadig.akeo.ie/) herunterladen und installieren
-* Der Guloprog sollte im Gerätemanager nun unter USB-Geräte als USBasp aufgeführt sein
